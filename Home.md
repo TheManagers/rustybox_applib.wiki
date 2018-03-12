@@ -16,4 +16,5 @@
 - scheduler startet immer einen neuen thread bei jeder Messung um Stau zu verhindern.
 - Wie registrieren sich Apps zur Messung? Cron-System? Event-System? Db(like Appbox)
 - Wie kann ein gutes System aussehen wo andere Apps nach einer Messung aufgerufen werden können?
+- Wo können wir Fehler vermeiden vom "alten System"?
 
